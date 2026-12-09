@@ -1,0 +1,27 @@
+{
+  "name": "project-25",
+  "version": "1.0.0",
+  "description": "The **Security System Administrator (SSA)** is a front-end simulation of a residential security system.  \r It models real-world alarm system behavior, including arming states, exit delays, zone monitoring, system indicators, and event logging.",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "mocha ./test/**/*.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Butiza-Hub/ssa-root-7.7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Butiza-Hub/ssa-root-7.7/issues"
+  },
+  "homepage": "https://github.com/Butiza-Hub/ssa-root-7.7#readme",
+  "devDependencies": {
+    "mocha": "^11.7.5"
+  }
+}
