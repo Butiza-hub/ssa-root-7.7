@@ -135,6 +135,10 @@ A future version could introduce a dedicated mobile layout if required by the pr
 - `localStorage` for event-log persistence
 - Browser-generated audible feedback
 
+**Testing**
+- Mocha
+- Node.js Assert
+
 **Development Tools**
 - Visual Studio Code
 - Git
@@ -163,7 +167,34 @@ code .
 
 Launch the application using a local development server, such as the Visual Studio Code Live Server extension.
 
-No package installation or build process is required for the current front-end version.
+The app needs no package installation or build process. Installation is only needed to run the tests.
+
+## Automated Testing
+
+SSA includes a basic automated testing setup using **Mocha** and Node.js's built-in **Assert** module.
+
+The tests cover:
+
+- System armed and disarmed states.
+- Alarm-triggering conditions.
+- Zone breach logic.
+- Input validation and error handling.
+
+Install the development dependencies:
+
+```bash
+npm install
+```
+
+Run the test suite:
+
+```bash
+npm test
+```
+
+The current test suite contains six tests covering the core SSA helper functions.
+
+**Latest test result:** 6 passing.
 
 ## Project Scope and Disclaimer
 
@@ -220,32 +251,3 @@ https://github.com/Butiza-hub/ssa-root-7.7/
 ---
 
 *Project 25 — Security System Administrator (SSA)*
-
-## Automated Testing
-
-SSA includes a basic automated testing setup using **Mocha** and Node.js's built-in **Assert** module.
-
-The tests cover:
-
-- System armed and disarmed states.
-- Alarm-triggering conditions.
-- Zone breach logic.
-- Input validation and error handling.
-
-### Running the Tests
-
-Install the development dependencies:
-
-```bash
-npm install
-```
-
-Run the automated test suite:
-
-```bash
-npm test
-```
-
-The current test suite contains six tests covering the core SSA helper functions.
-
-**Latest test result:** 6 passing.
